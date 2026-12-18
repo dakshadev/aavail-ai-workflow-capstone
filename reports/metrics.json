@@ -1,0 +1,110 @@
+{
+  "eda": {
+    "training_days": 611,
+    "training_months": 21,
+    "total_revenue": 3914197.37,
+    "top_country": "United Kingdom",
+    "top_country_revenue": 3521513.5,
+    "top_countries": [
+      "United Kingdom",
+      "EIRE",
+      "Germany",
+      "France",
+      "Norway",
+      "Spain",
+      "Hong Kong",
+      "Portugal",
+      "Singapore",
+      "Netherlands"
+    ]
+  },
+  "model_comparison": {
+    "chosen_model": "random_forest",
+    "chosen_validation": {
+      "rmse": 45497.31077987459,
+      "mae": 38702.23624334207,
+      "mape": 21.572216602890265,
+      "bias_pct": -18.218992024151166,
+      "n": 90,
+      "baseline_rmse": 28589.127474008812,
+      "baseline_mape": 13.539642362562299
+    },
+    "candidates": {
+      "ridge": {
+        "rmse": 82441.0157015107,
+        "mae": 73409.91436833607,
+        "mape": 40.25274064788651,
+        "bias_pct": -40.63910318811292,
+        "n": 90
+      },
+      "random_forest": {
+        "rmse": 45497.31077987459,
+        "mae": 38702.23624334207,
+        "mape": 21.572216602890265,
+        "bias_pct": -18.218992024151166,
+        "n": 90
+      },
+      "gradient_boosting": {
+        "rmse": 54325.064206853436,
+        "mae": 46566.016525625884,
+        "mape": 25.585970333047587,
+        "bias_pct": -25.79302463659392,
+        "n": 90
+      }
+    },
+    "baselines": {
+      "naive_last_30": {
+        "rmse": 28589.127474008812,
+        "mae": 23869.5086,
+        "mape": 13.539642362562299,
+        "bias_pct": -4.122205747191603,
+        "n": 90
+      },
+      "seasonal_naive": {
+        "rmse": 52053.03343396186,
+        "mae": 45745.63034444445,
+        "mape": 25.511311079170145,
+        "bias_pct": -11.157842366283885,
+        "n": 90
+      }
+    },
+    "train_rows": 492,
+    "train_start": "2018-02-26",
+    "train_end": "2019-07-02"
+  },
+  "baseline_comparison": {
+    "holdout_rows": 90,
+    "model_rmse": 45497.31,
+    "baseline_rmse": 28589.13
+  },
+  "monitoring": {
+    "months": [
+      {
+        "target_month": "2019-08",
+        "actual": 139041.52,
+        "predicted": 159735.36,
+        "ape_pct": 14.88
+      },
+      {
+        "target_month": "2019-09",
+        "actual": 201293.42,
+        "predicted": 263930.7,
+        "ape_pct": 31.12
+      },
+      {
+        "target_month": "2019-10",
+        "actual": 261544.79,
+        "predicted": 201289.27,
+        "ape_pct": 23.04
+      },
+      {
+        "target_month": "2019-11",
+        "actual": 325455.65,
+        "predicted": 192336.42,
+        "ape_pct": 40.9
+      }
+    ],
+    "mean_ape_pct": 27.48,
+    "status": "warn"
+  }
+}

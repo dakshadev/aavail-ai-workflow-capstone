@@ -1,0 +1,25 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+aavail-venv/
+env/
+
+# Generated artifacts (recreated by scripts / API / tests)
+models/
+models_test/
+logs/
+logs_test/
+tests/_output/
+data/cache/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
